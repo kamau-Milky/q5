@@ -1,0 +1,29 @@
+{
+  "query_index": 4,
+  "queries": {
+    "trading strategy": {
+      "openalex_page": 2,
+      "openalex_done": false,
+      "arxiv_start": 50,
+      "arxiv_done": false
+    },
+    "quantitative trading": {
+      "openalex_page": 2,
+      "openalex_done": false,
+      "arxiv_start": 50,
+      "arxiv_done": false
+    },
+    "forex trading": {
+      "openalex_page": 2,
+      "openalex_done": false,
+      "arxiv_start": 50,
+      "arxiv_done": false
+    },
+    "stock trading": {
+      "openalex_page": 2,
+      "openalex_done": false,
+      "arxiv_start": 0,
+      "arxiv_done": false
+    }
+  }
+}

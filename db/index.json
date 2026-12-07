@@ -1,0 +1,42 @@
+[
+  {
+    "paper_id": "d71df255-6a68-41f5-9582-737c34ff72b7",
+    "title": "",
+    "source_url": "",
+    "extraction_timestamp": "2026-08-05T20:17:24.662893+00:00",
+    "processing_status": "failed",
+    "reproducibility_score": 0,
+    "completeness_pct": 0,
+    "file": "./db\\papers\\d71df255-6a68-41f5-9582-737c34ff72b7.json"
+  },
+  {
+    "paper_id": "b20921e1-be42-4b0a-be10-263de4b2ebb7",
+    "title": "",
+    "source_url": "",
+    "extraction_timestamp": "2026-08-07T19:35:24.581365+00:00",
+    "processing_status": "failed",
+    "reproducibility_score": 0,
+    "completeness_pct": 0,
+    "file": "./db\\papers\\b20921e1-be42-4b0a-be10-263de4b2ebb7.json"
+  },
+  {
+    "paper_id": "1ee9483e-f32d-4fff-b423-84a457a9ce9c",
+    "title": "",
+    "source_url": "https://doi.org/10.1109/access.2021.3105259",
+    "extraction_timestamp": "2026-08-17T21:17:47.006135+00:00",
+    "processing_status": "failed",
+    "reproducibility_score": 0,
+    "completeness_pct": 0,
+    "file": "./db\\papers\\1ee9483e-f32d-4fff-b423-84a457a9ce9c.json"
+  },
+  {
+    "paper_id": "6d4abfe7-7a70-4518-8e89-48ed49dbdb94",
+    "title": "",
+    "source_url": "http://hdl.handle.net/10818/29348",
+    "extraction_timestamp": "2026-08-17T21:18:49.632342+00:00",
+    "processing_status": "failed",
+    "reproducibility_score": 0,
+    "completeness_pct": 0,
+    "file": "./db\\papers\\6d4abfe7-7a70-4518-8e89-48ed49dbdb94.json"
+  }
+]

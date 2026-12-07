@@ -1,0 +1,61 @@
+{
+  "paper_id": "d71df255-6a68-41f5-9582-737c34ff72b7",
+  "source_url": "",
+  "extraction_timestamp": "2026-08-05T20:17:24.662893+00:00",
+  "processing_status": "failed",
+  "data": {
+    "paper_id": "d71df255-6a68-41f5-9582-737c34ff72b7",
+    "source_url": "",
+    "title": "",
+    "authors": [],
+    "year": "",
+    "journal": "",
+    "market": "",
+    "asset_class": "",
+    "timeframe": "",
+    "strategy_type": "",
+    "strategy_summary": "",
+    "indicators": [],
+    "entry_rules": [],
+    "exit_rules": [],
+    "parameters": {},
+    "assumptions": [],
+    "risk_management": {
+      "position_sizing": "",
+      "max_risk_per_trade": "",
+      "portfolio_constraints": "",
+      "capital_allocation": ""
+    },
+    "backtest_requirements": {
+      "data_required": "",
+      "timeframe": "",
+      "commission": "",
+      "spread": "",
+      "slippage": "",
+      "lookback_period": "",
+      "assets": []
+    },
+    "results": {
+      "net_profit": null,
+      "sharpe_ratio": null,
+      "win_rate": null,
+      "max_drawdown": null,
+      "profit_factor": null,
+      "cagr": null
+    },
+    "reproducibility": {
+      "score": 0,
+      "reason": ""
+    },
+    "paper_completeness": {
+      "entry_rules_pct": 0,
+      "exit_rules_pct": 0,
+      "risk_management_pct": 0,
+      "backtest_pct": 0,
+      "overall_pct": 0,
+      "missing_information": []
+    },
+    "reusable_ideas": [],
+    "summary": ""
+  }
+}
